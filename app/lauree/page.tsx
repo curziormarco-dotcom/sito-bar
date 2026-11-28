@@ -271,7 +271,7 @@ export default function GraduationsPage() {
             <p className="home-eyebrow">{copy.title}</p>
             <h1 id="graduation-title" className="editorial-title"><span>{PAGE_TITLES[lang][0]}</span><em>{PAGE_TITLES[lang][1]}</em></h1>
             <p className="editorial-lead">{copy.subtitle}</p>
-            <div className="graduation-opening-actions"><a href="tel:+390499813795" className="home-text-link">{copy.ctaCall} <LinkArrow /></a><a href="https://wa.me/393498183485" target="_blank" rel="noreferrer" className="home-text-link">{copy.ctaWhatsApp} <LinkArrow /></a></div>
+            <div className="graduation-opening-actions"><a href="tel:+390499813795" className="home-text-link">{copy.ctaCall} <LinkArrow /></a><a href="https://wa.me/390499813795" target="_blank" rel="noreferrer" className="home-text-link">{copy.ctaWhatsApp} <LinkArrow /></a></div>
           </div>
           <div className="graduation-slideshow">
             {GRADUATION_IMAGES.map((image, index) => <Image key={image.src} src={image.src} alt={index === activeImageIndex ? copy.imageAlt : ""} aria-hidden={index !== activeImageIndex} fill sizes="(min-width: 900px) 50vw, 100vw" priority={index === 0} className={`graduation-slide ${index === activeImageIndex ? "is-active" : ""}`} />)}
@@ -306,7 +306,7 @@ export default function GraduationsPage() {
 
       <div className="home-container">
         <section className="editorial-section graduation-cake" aria-labelledby="cake-title"><h2 id="cake-title" className="home-heading" data-reveal="up">{copy.cakeTitle}</h2><div><p className="editorial-lead">{copy.cakeText}</p><p className="graduation-cake-price">{copy.cakeService}</p></div></section>
-        <section className="editorial-contact" aria-label={copy.detailsTitle}><p>{copy.detailsTitle}</p><div><a href="tel:+390499813795" className="home-button">{copy.ctaCall} <LinkArrow /></a><a href="https://wa.me/393498183485" target="_blank" rel="noreferrer" className="home-button">{copy.ctaWhatsApp} <LinkArrow /></a></div></section>
+        <section className="editorial-contact" aria-label={copy.detailsTitle}><p>{copy.detailsTitle}</p><div><a href="tel:+390499813795" className="home-button">{copy.ctaCall} <LinkArrow /></a><a href="https://wa.me/390499813795" target="_blank" rel="noreferrer" className="home-button">{copy.ctaWhatsApp} <LinkArrow /></a></div></section>
       </div>
     </div>
   );

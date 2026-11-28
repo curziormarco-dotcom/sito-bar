@@ -388,7 +388,7 @@ export default function HomePage() {
       bookingCopy.confirmationStatus,
     ].filter(Boolean).join("\n");
 
-    window.open(`https://wa.me/393498183485?text=${encodeURIComponent(message)}`, "_blank", "noopener,noreferrer");
+    window.open(`https://wa.me/390499813795?text=${encodeURIComponent(message)}`, "_blank", "noopener,noreferrer");
   };
 
   return (
@@ -517,9 +517,9 @@ export default function HomePage() {
                   <span>{bookingCopy.directCall}</span>
                   <span className="booking-contact-number">049 981 3795</span>
                 </a>
-                <a href="https://wa.me/393498183485" target="_blank" rel="noopener noreferrer" className="booking-contact-button booking-contact-whatsapp">
+                <a href="https://wa.me/390499813795" target="_blank" rel="noopener noreferrer" className="booking-contact-button booking-contact-whatsapp">
                   <span>{bookingCopy.directWhatsApp}</span>
-                  <span className="booking-contact-number">349 818 3485</span>
+                  <span className="booking-contact-number">049 981 3795</span>
                 </a>
               </div>
             </div>
