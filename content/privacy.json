@@ -2,23 +2,23 @@
   "it": {
     "title": "Privacy e Cookie Policy",
     "label": "Privacy",
-    "updated": "Ultimo aggiornamento: 20 settembre 2026 · Versione 2026-09-20.2",
-    "intro": "Questa informativa descrive in modo sintetico come vengono trattati i dati personali degli utenti che visitano il sito di Bar da Luciano di Curzio Davide.",
+    "updated": "Ultimo aggiornamento: 30 novembre 2026 · Versione 2026-11-30.1",
+    "intro": "Questa informativa descrive in modo sintetico come vengono trattati i dati personali degli utenti che visitano il sito di Bar da Luciano.",
     "preferences": "Preferenze",
-    "preferencesText": "Puoi autorizzare o disattivare ciascun servizio. Le scelte vengono salvate subito.",
+    "preferencesText": "Puoi autorizzare o disattivare ciascun servizio. Le scelte sono applicate subito; se il browser ne impedisce il salvataggio, i servizi facoltativi restano disattivati.",
     "sections": [
       {
         "title": "Titolare del trattamento",
         "body": [
-          "Il titolare del trattamento e Bar da Luciano di Curzio Davide, con sede in via Nazareth 20, 35128 Padova.",
-          "Per richieste relative alla privacy e possibile contattare il locale all'indirizzo email davide_patrizia@alice.it o al numero 049 981 3795."
+          "Il titolare del trattamento è Curzio Davide, titolare del Bar da Luciano, con sede in via Nazareth 20, 35128 Padova, P. IVA 03476210285.",
+          "Per richieste relative alla privacy è possibile contattare il locale all'indirizzo email davide_patrizia@alice.it o al numero 049 981 3795."
         ],
         "links": []
       },
       {
         "title": "Dati trattati",
         "body": [
-          "Le pagine pubbliche non prevedono registrazione, account cliente, form di contatto o acquisti online. L’area di gestione è riservata al personale autorizzato.",
+          "Le pagine pubbliche non prevedono registrazione, account cliente o acquisti online. La home contiene un modulo per preparare una richiesta da inviare su WhatsApp, descritto di seguito. L’area di gestione è riservata al personale autorizzato.",
           "Quando l'utente contatta il locale telefonicamente o tramite servizi esterni, vengono trattati solo i dati necessari a rispondere alla richiesta, ad esempio nome, recapito e contenuto del messaggio.",
           "Durante la navigazione possono essere trattati dati tecnici necessari al funzionamento del sito, come indirizzo IP, dati del dispositivo, browser utilizzato e log tecnici generati dal servizio di hosting.",
           "Solo previo consenso, Vercel Web Analytics raccoglie dati sulle pagine visitate, data e ora della visita, provenienza del traffico, posizione geografica approssimativa, dispositivo, sistema operativo e browser. I report sono aggregati. Non inviamo eventi personalizzati e rimuoviamo parametri e frammenti dagli indirizzi delle pagine trasmessi; le pagine di amministrazione sono escluse."
@@ -26,25 +26,37 @@
         "links": []
       },
       {
+        "title": "Modulo per preparare una richiesta su WhatsApp",
+        "body": [
+          "Il modulo richiede tipo di richiesta, nome, numero di persone, data e orario; le note sono facoltative. Questi campi servono a preparare il messaggio richiesto dall’utente. Se non compili i campi obbligatori, non è possibile proseguire dal modulo; puoi comunque contattare il locale telefonicamente o con il collegamento diretto a WhatsApp.",
+          "Durante la compilazione i dati restano nella memoria della pagina: il sito non li invia a un proprio server né li salva in un archivio prenotazioni. Premendo il pulsante per proseguire su WhatsApp, i campi compilati vengono inclusi nell’indirizzo del servizio esterno e trasmessi a WhatsApp già all’apertura, anche se poi non invii il messaggio nella chat.",
+          "Per far arrivare la richiesta al locale devi premere Invia in WhatsApp. La compilazione del modulo e l’apertura di WhatsApp non confermano la prenotazione: occorre la risposta di conferma del locale.",
+          "Le note sono destinate solo a dettagli organizzativi. Non inserire dati sulla salute, allergie, documenti o altre informazioni personali delicate, né dati non necessari di altre persone. Per informazioni sugli alimenti consulta la pagina Allergeni e confrontati con il personale prima del consumo."
+        ],
+        "links": []
+      },
+      {
         "title": "Finalità e base giuridica",
         "body": [
           "I dati sono trattati per rispondere alle richieste dell'utente, fornire informazioni sul locale, gestire eventuali prenotazioni e garantire sicurezza e corretto funzionamento del sito.",
-          "I dati possono inoltre essere trattati per produrre statistiche aggregate sull'utilizzo del sito e comprendere in forma anonima quante visite ricevono le pagine.",
-          "Per le richieste dell’utente, la base giuridica è l’esecuzione di misure precontrattuali o contrattuali; per gli obblighi normativi è l’adempimento di obblighi di legge; per funzionamento e sicurezza è il legittimo interesse del titolare. L’attivazione delle statistiche e di Google Maps si basa invece sul consenso, facoltativo e revocabile in qualsiasi momento senza pregiudicare la liceità del trattamento precedente."
+          "Le statistiche facoltative servono a misurare l’utilizzo delle pagine mediante report aggregati, senza inviare i campi del modulo o eventi personalizzati.",
+          "Per rispondere alle richieste e gestire le prenotazioni, la base giuridica è l’esecuzione di misure precontrattuali richieste dall’utente o del contratto (art. 6, par. 1, lett. b GDPR); per gli obblighi normativi, l’adempimento di obblighi di legge (lett. c); per funzionamento, amministrazione e sicurezza, il legittimo interesse del titolare a rendere disponibile e proteggere il sito (lett. f). L’attivazione delle statistiche e di Google Maps si basa invece sul consenso (lett. a), facoltativo e revocabile in qualsiasi momento senza pregiudicare la liceità del trattamento precedente. Rifiutare mappa e statistiche non impedisce di contattare il locale o richiedere una prenotazione.",
+          "Il titolare non utilizza i dati del sito per decisioni basate unicamente su trattamenti automatizzati con effetti giuridici o analogamente significativi, né per profilazione pubblicitaria."
         ],
         "links": []
       },
       {
         "title": "Cookie e strumenti simili",
         "body": [
-          "Il sito non usa strumenti di profilazione pubblicitaria, Google Analytics o Meta Pixel.",
-          "Possono essere usati cookie o strumenti tecnici necessari al funzionamento del sito e dell'hosting. Per questi strumenti non e richiesto il consenso preventivo.",
+          "Il titolare non usa Google Analytics, Meta Pixel o strumenti propri per creare profili pubblicitari. L’eventuale trattamento svolto dai fornitori esterni segue anche le rispettive informative.",
+          "Possono essere usati cookie o strumenti tecnici necessari al funzionamento del sito e dell'hosting. Per questi strumenti non è richiesto il consenso preventivo.",
           "Il sito integra Vercel Web Analytics, fornito da Vercel Inc., per misurare visite e pagine visualizzate. Il servizio viene caricato solo dopo il consenso alle statistiche. Secondo Vercel, non usa cookie per identificare i visitatori e impiega un identificativo derivato dalla richiesta, senza tracciamento tra siti diversi; la sessione del visitatore viene eliminata dopo 24 ore. Questo termine non coincide con la conservazione dei report aggregati.",
-          "Il banner presenta i pulsanti Rifiuta e Accetto, riferiti a statistiche e Google Maps. È possibile autorizzare separatamente le due finalità nella sezione Preferenze di questa pagina, raggiungibile dal link Privacy del banner. Le preferenze sono salvate sul dispositivo tramite localStorage con la chiave bar-da-luciano-cookie-consent-v2, insieme alla data e ora della scelta e alla versione dell’informativa, fino alla modifica delle scelte o alla cancellazione dei dati del browser. I precedenti consensi alla sola mappa non attivano le statistiche. La registrazione resta nel browser: non viene inviato un registro centralizzato dei consensi al locale, né vengono aggiunti indirizzi IP o identificativi personali a questa registrazione.",
+          "Google Maps riceve l’indirizzo IP e dati tecnici della richiesta e può utilizzare cookie o identificativi propri. Finalità e durate sono descritte nella documentazione sui cookie di Google.",
+          "Il banner permette di rifiutare, accettare entrambi i servizi oppure personalizzare le scelte. Puoi autorizzare separatamente statistiche e Google Maps nella sezione Preferenze di questa pagina. Le preferenze sono salvate sul dispositivo tramite localStorage con la chiave bar-da-luciano-cookie-consent-v2, insieme alla data e ora della scelta e alla versione dell’informativa, fino alla modifica delle scelte o alla cancellazione dei dati del browser. La registrazione resta nel browser: non viene inviato un registro centralizzato dei consensi al locale, né vengono aggiunti indirizzi IP o identificativi personali a questa registrazione. Se il browser impedisce di salvare le scelte, i servizi facoltativi restano disattivati.",
           "In assenza di consenso o in caso di rifiuto, i rispettivi servizi restano bloccati: le statistiche non vengono caricate e la mappa non viene incorporata. Il pulsante di attivazione presente sulla mappa autorizza soltanto Google Maps.",
-          "L’utente può revocare il consenso e scegliere nuovamente in qualsiasi momento tramite il pulsante Preferenze cookie in fondo al sito. La revoca interrompe le nuove rilevazioni, senza eliminare automaticamente i report aggregati già prodotti.",
-          "Per maggiori informazioni su Vercel Web Analytics, l'utente puo consultare la documentazione privacy di Vercel Analytics e la Privacy Policy di Vercel.",
-          "Per maggiori informazioni sul trattamento dati da parte di Google, l’utente puo consultare la Privacy Policy di Google e i Termini aggiuntivi di Google Maps."
+          "Il collegamento Preferenze cookie in fondo al sito apre questa pagina senza modificare le scelte. Qui puoi disattivare ciascun servizio o rifiutarli entrambi: la modifica viene applicata subito. La revoca blocca i nuovi caricamenti del servizio e le nuove rilevazioni; non elimina automaticamente report, dati o cookie già raccolti dai fornitori. Puoi gestire i cookie già presenti anche attraverso il browser e le impostazioni del relativo fornitore.",
+          "Per maggiori informazioni su Vercel Web Analytics, l'utente può consultare la documentazione privacy di Vercel Analytics e la Privacy Policy di Vercel.",
+          "Per maggiori informazioni sul trattamento dati da parte di Google, l’utente può consultare la Privacy Policy di Google e i Termini aggiuntivi di Google Maps."
         ],
         "links": [
           {
@@ -62,6 +74,10 @@
           {
             "label": "Termini aggiuntivi di Google Maps",
             "href": "https://www.google.com/help/terms_maps/"
+          },
+          {
+            "label": "Cookie e tecnologie di Google",
+            "href": "https://policies.google.com/technologies/cookies"
           }
         ]
       },
@@ -69,7 +85,8 @@
         "title": "Fornitori e destinatari dei dati",
         "body": [
           "I dati necessari alle richieste e alle prenotazioni sono accessibili al titolare e alle persone autorizzate del locale. Vercel Inc. fornisce l’hosting e Web Analytics; il trattamento per conto del cliente è disciplinato dal relativo accordo sul trattamento dei dati (DPA). Google fornisce la mappa incorporata, caricata solo con il consenso. I fornitori possono avvalersi dei soggetti indicati nei propri elenchi di subfornitori.",
-          "I collegamenti a Instagram, Google Recensioni e WhatsApp aprono servizi esterni. La sola presenza di questi collegamenti non incorpora i rispettivi contenuti nelle pagine. Aprendoli, i dati vengono trattati anche dal fornitore del servizio secondo la propria informativa."
+          "I collegamenti a Instagram, Google Recensioni e WhatsApp aprono servizi esterni. La sola presenza di questi collegamenti non incorpora i rispettivi contenuti nelle pagine. Aprendoli, i dati vengono trattati anche dal fornitore del servizio secondo la propria informativa.",
+          "Per le comunicazioni richieste sono inoltre coinvolti i fornitori dei servizi di posta elettronica e telefonia utilizzati."
         ],
         "links": []
       },
@@ -116,7 +133,8 @@
       {
         "title": "Conservazione",
         "body": [
-          "Per richieste e prenotazioni, comprese quelle via WhatsApp, la conservazione è determinata dalla gestione della conversazione e dall’esecuzione della prenotazione. L’eventuale conservazione successiva è limitata ai dati necessari per obblighi amministrativi o fiscali, oppure per l’accertamento, l’esercizio o la difesa di un diritto. Le copie mantenute dai servizi di messaggistica seguono anche le condizioni del relativo fornitore.",
+          "Il sito non conserva una copia della bozza del modulo in un archivio prenotazioni. Dopo l’apertura di WhatsApp, la gestione delle copie nella chat, nei dispositivi e negli eventuali backup dipende anche dai servizi e dalle impostazioni utilizzati.",
+          "Per le conversazioni ordinarie relative a richieste e prenotazioni, comprese chat WhatsApp ed email, il termine di conservazione adottato è di 90 giorni dalla visita oppure dall’ultimo contatto se non viene effettuata una prenotazione; entro tale termine è prevista la cancellazione. Sono conservati separatamente, oltre questo termine, soltanto i dati necessari per specifici obblighi amministrativi o fiscali, per il periodo previsto dalla legge, oppure per l’accertamento, l’esercizio o la difesa di un diritto, per il tempo necessario a tale finalità. Questo non comporta la conservazione automatica dell’intera conversazione. Le copie gestite dai servizi esterni sono soggette anche ai loro tempi di cancellazione e alle relative impostazioni di backup.",
           "Per i log tecnici, il periodo dipende dal servizio di hosting e dalle impostazioni contrattuali attive: i criteri sono la diagnosi degli errori, la sicurezza e l’analisi di incidenti. Le credenziali tecniche dell’area amministrativa seguono la scadenza o revoca della sessione; la cronologia delle modifiche su GitHub è distinta dalla sessione ed è mantenuta per la tracciabilità e il ripristino dei contenuti.",
           "I limiti di disponibilità dei report sono pubblicati nella documentazione di Vercel Web Analytics.",
           "I report statistici aggregati restano disponibili secondo i limiti di conservazione del piano Vercel attivo. La finestra di consultazione non equivale a una garanzia di cancellazione di tutte le copie detenute dal fornitore."
@@ -131,25 +149,31 @@
       {
         "title": "Diritti dell'utente",
         "body": [
-          "L'utente puo chiedere accesso, rettifica, cancellazione, limitazione del trattamento, opposizione al trattamento e portabilita dei dati nei casi previsti dal Regolamento UE 2016/679.",
-          "L'utente puo inoltre proporre reclamo al Garante per la protezione dei dati personali."
+          "L'utente può chiedere accesso, rettifica, cancellazione, limitazione del trattamento, opposizione al trattamento e portabilità dei dati nei casi previsti dal Regolamento UE 2016/679.",
+          "Per esercitare questi diritti, scrivi a davide_patrizia@alice.it o contatta il titolare ai recapiti indicati sopra, specificando la richiesta. Il consenso ai servizi facoltativi può essere revocato anche dalla sezione Preferenze di questa pagina.",
+          "L'utente può inoltre proporre reclamo al Garante per la protezione dei dati personali."
         ],
-        "links": []
+        "links": [
+          {
+            "label": "Diritti e reclami — Garante per la protezione dei dati personali",
+            "href": "https://www.garanteprivacy.it/i-miei-diritti"
+          }
+        ]
       }
     ]
   },
   "en": {
     "title": "Privacy and Cookie Policy",
     "label": "Privacy",
-    "updated": "Last updated: 20 September 2026 · Version 2026-09-20.2",
-    "intro": "This notice summarises how the personal data of visitors to the website of Bar da Luciano di Curzio Davide is processed.",
+    "updated": "Last updated: 30 November 2026 · Version 2026-11-30.1",
+    "intro": "This notice summarises how the personal data of visitors to the website of Bar da Luciano is processed.",
     "preferences": "Preferences",
-    "preferencesText": "You can enable or disable each service. Your choices are saved immediately.",
+    "preferencesText": "You can enable or disable each service. Choices take effect immediately; if your browser prevents them from being saved, optional services remain disabled.",
     "sections": [
       {
         "title": "Data controller",
         "body": [
-          "The data controller is Bar da Luciano di Curzio Davide, based at Via Nazareth 20, 35128 Padova, Italy.",
+          "The data controller is Curzio Davide, owner of Bar da Luciano, based at Via Nazareth 20, 35128 Padova, Italy, VAT number 03476210285.",
           "For privacy enquiries, contact the bar at davide_patrizia@alice.it or +39 049 981 3795."
         ],
         "links": []
@@ -157,7 +181,7 @@
       {
         "title": "Data processed",
         "body": [
-          "The public pages do not offer registration, customer accounts, contact forms or online purchases. The management area is restricted to authorised staff.",
+          "The public pages do not offer registration, customer accounts or online purchases. The home page has a form for preparing a request to send through WhatsApp, described below. The management area is restricted to authorised staff.",
           "When you contact the bar by telephone or through external services, we process only the data needed to respond, such as your name, contact details and message.",
           "Browsing may involve processing technical data required to operate the website, such as your IP address, device and browser information, and technical logs generated by the hosting service.",
           "Only with prior consent, Vercel Web Analytics collects data about pages visited, visit date and time, traffic sources, approximate location, device, operating system and browser. Reports are aggregated. We do not send custom events, and we remove query parameters and fragments from page URLs sent to the service; administration pages are excluded."
@@ -165,23 +189,35 @@
         "links": []
       },
       {
+        "title": "Form for preparing a WhatsApp request",
+        "body": [
+          "The form requires the request type, name, number of guests, date and time; notes are optional. These fields are used to prepare the message you request. If you do not complete the required fields, you cannot continue through the form; you can still contact the bar by telephone or through the direct WhatsApp link.",
+          "While you complete the form, the data stays in the page’s memory: the website does not send it to its own server or save it in a reservation database. When you press the button to continue on WhatsApp, the completed fields are included in the external service’s address and transmitted to WhatsApp as it opens, even if you do not subsequently send the chat message.",
+          "To deliver your request to the bar, you must press Send in WhatsApp. Completing the form and opening WhatsApp do not confirm your reservation: the bar must reply with confirmation.",
+          "Notes are for organisational details only. Do not enter health information, allergies, documents or other sensitive personal information, or unnecessary information about other people. For food information, consult the Allergens page and speak with staff before consuming food."
+        ],
+        "links": []
+      },
+      {
         "title": "Purposes and legal basis",
         "body": [
           "Data is processed to respond to enquiries, provide information about the bar, manage reservations and ensure the security and proper operation of the website.",
-          "Data may also be processed to produce aggregated website usage statistics and understand anonymously how many views pages receive.",
-          "For user enquiries, the legal basis is taking pre-contractual steps or performing a contract; for statutory requirements, it is compliance with legal obligations; for operation and security, it is the controller’s legitimate interest. Statistics and Google Maps are activated on the basis of optional consent, which may be withdrawn at any time without affecting the lawfulness of earlier processing."
+          "Optional statistics measure page usage through aggregated reports, without sending form fields or custom events.",
+          "The legal basis for responding to enquiries and managing reservations is taking pre-contractual steps at your request or performing a contract (GDPR Article 6(1)(b)); for statutory requirements, compliance with legal obligations (point (c)); for operation, administration and security, the controller’s legitimate interest in providing and protecting the website (point (f)). Statistics and Google Maps are instead activated on the basis of optional consent (point (a)), which may be withdrawn at any time without affecting the lawfulness of earlier processing. Rejecting the map or statistics does not prevent you from contacting the bar or requesting a reservation.",
+          "The controller does not use website data for decisions based solely on automated processing that produce legal or similarly significant effects, or for advertising profiling."
         ],
         "links": []
       },
       {
         "title": "Cookies and similar tools",
         "body": [
-          "The website does not use advertising profiling tools, Google Analytics or Meta Pixel.",
+          "The controller does not use Google Analytics, Meta Pixel or its own tools to create advertising profiles. Processing by external providers is also subject to their respective privacy notices.",
           "Cookies or technical tools necessary for the website and hosting service to function may be used. Prior consent is not required for these tools.",
           "The website integrates Vercel Web Analytics, provided by Vercel Inc., to measure visits and page views. The service loads only after consent to statistics. According to Vercel, it identifies visitors without cookies, using an identifier derived from the request and without tracking across different websites; the visitor session is discarded after 24 hours. This period is not the retention period for aggregated reports.",
-          "The banner has Reject and Accept buttons covering statistics and Google Maps. You can authorise each purpose separately in the Preferences section of this page, accessible through the banner’s Privacy link. Preferences are stored on your device in localStorage under bar-da-luciano-cookie-consent-v2, together with the date and time of your choice and the notice version, until you change them or clear your browser data. Earlier consent to the map alone does not enable statistics. The record stays in your browser: no central consent log is sent to the bar, and no IP addresses or personal identifiers are added to this record.",
+          "Google Maps receives your IP address and technical request data and may use its own cookies or identifiers. Their purposes and lifetimes are described in Google’s cookie documentation.",
+          "The banner lets you reject, accept both services or customise your choices. You can authorise statistics and Google Maps separately in the Preferences section of this page. Preferences are stored on your device in localStorage under bar-da-luciano-cookie-consent-v2, together with the date and time of your choice and the notice version, until you change them or clear your browser data. The record stays in your browser: no central consent log is sent to the bar, and no IP addresses or personal identifiers are added to this record. If your browser prevents preferences from being saved, optional services remain disabled.",
           "Without consent, or if you reject a service, it remains blocked: statistics do not load and the map is not embedded. The activation button on the map authorises Google Maps only.",
-          "You can withdraw consent and choose again at any time using the Cookies button at the bottom of the website. Withdrawal stops new measurements without automatically deleting aggregated reports already produced.",
+          "The Cookie preferences link at the bottom of the website opens this page without changing your choices. Here you can disable either service or reject both; changes take effect immediately. Withdrawal blocks new service loads and measurements; it does not automatically delete reports, data or cookies already collected by providers. You can also manage existing cookies through your browser and the relevant provider’s settings.",
           "For more information about Vercel Web Analytics, consult the Vercel Analytics privacy documentation and Vercel Privacy Notice linked below.",
           "For more information about Google’s processing, consult Google’s Privacy Policy and the Google Maps Additional Terms linked below."
         ],
@@ -201,6 +237,10 @@
           {
             "href": "https://www.google.com/help/terms_maps/",
             "label": "Google Maps Additional Terms"
+          },
+          {
+            "label": "Google cookies and technologies",
+            "href": "https://policies.google.com/technologies/cookies"
           }
         ]
       },
@@ -208,7 +248,8 @@
         "title": "Service providers and data recipients",
         "body": [
           "Data needed for enquiries and reservations is accessible to the controller and authorised staff at the bar. Vercel Inc. provides hosting and Web Analytics; processing on behalf of the customer is governed by its Data Processing Addendum (DPA). Google provides the embedded map, which loads only with consent. Providers may use the organisations listed in their subprocessor lists.",
-          "Links to Instagram, Google Reviews and WhatsApp open external services. The presence of these links alone does not embed their content in our pages. Opening them also involves processing by the service provider under its own privacy notice."
+          "Links to Instagram, Google Reviews and WhatsApp open external services. The presence of these links alone does not embed their content in our pages. Opening them also involves processing by the service provider under its own privacy notice.",
+          "The email and telephone service providers used are also involved in the communications you request."
         ],
         "links": []
       },
@@ -255,7 +296,8 @@
       {
         "title": "Retention",
         "body": [
-          "For enquiries and reservations, including WhatsApp messages, retention is determined by handling the conversation and fulfilling the reservation. Any subsequent retention is limited to data necessary for administrative or tax obligations, or for establishing, exercising or defending a legal claim. Copies held by messaging services are also subject to the provider’s terms.",
+          "The website does not keep a copy of the draft form in a reservation database. After WhatsApp opens, the handling of copies in the chat, on devices and in any backups also depends on the services and settings used.",
+          "The adopted retention limit for ordinary conversations about enquiries and reservations, including WhatsApp chats and emails, is 90 days after the visit, or after the last contact if no reservation is made; deletion is scheduled within that limit. Beyond this period, only data needed for specific administrative or tax obligations is retained separately for the statutory period, or data needed to establish, exercise or defend a legal claim for as long as that purpose requires. This does not mean that the entire conversation is automatically retained. Copies managed by external services are also subject to their deletion periods and backup settings.",
           "For technical logs, the period depends on the hosting service and active contractual settings: the criteria are error diagnosis, security and incident analysis. Technical credentials for the administration area follow session expiry or revocation; the GitHub change history is separate from the session and is kept for traceability and restoring content.",
           "Report availability limits are published in the Vercel Web Analytics documentation linked below.",
           "Aggregated statistical reports remain available within the retention limits of the active Vercel plan. The reporting window does not guarantee deletion of all copies held by the provider."
@@ -271,24 +313,30 @@
         "title": "Your rights",
         "body": [
           "You may request access, rectification, erasure, restriction of processing, object to processing and request data portability in the cases provided for by Regulation (EU) 2016/679.",
+          "To exercise these rights, email davide_patrizia@alice.it or contact the controller using the details above, explaining your request. You can also withdraw consent to optional services in the Preferences section of this page.",
           "You may also lodge a complaint with the Italian Data Protection Authority (Garante per la protezione dei dati personali)."
         ],
-        "links": []
+        "links": [
+          {
+            "label": "Rights and complaints — Italian Data Protection Authority",
+            "href": "https://www.garanteprivacy.it/i-miei-diritti"
+          }
+        ]
       }
     ]
   },
   "fr": {
     "title": "Politique de confidentialité et de cookies",
     "label": "Confidentialité",
-    "updated": "Dernière mise à jour : 20 septembre 2026 · Version 2026-09-20.2",
-    "intro": "Cette notice résume le traitement des données personnelles des visiteurs du site de Bar da Luciano di Curzio Davide.",
+    "updated": "Dernière mise à jour : 30 novembre 2026 · Version 2026-11-30.1",
+    "intro": "Cette notice résume le traitement des données personnelles des visiteurs du site de Bar da Luciano.",
     "preferences": "Préférences",
-    "preferencesText": "Vous pouvez autoriser ou désactiver chaque service. Vos choix sont enregistrés immédiatement.",
+    "preferencesText": "Vous pouvez autoriser ou désactiver chaque service. Les choix prennent effet immédiatement ; si le navigateur empêche leur enregistrement, les services facultatifs restent désactivés.",
     "sections": [
       {
         "title": "Responsable du traitement",
         "body": [
-          "Le responsable du traitement est Bar da Luciano di Curzio Davide, situé Via Nazareth 20, 35128 Padova, Italie.",
+          "Le responsable du traitement est Curzio Davide, propriétaire du Bar da Luciano, situé Via Nazareth 20, 35128 Padova, Italie, numéro de TVA 03476210285.",
           "Pour toute demande relative à la confidentialité, contactez le bar à davide_patrizia@alice.it ou au +39 049 981 3795."
         ],
         "links": []
@@ -296,7 +344,7 @@
       {
         "title": "Données traitées",
         "body": [
-          "Les pages publiques ne proposent ni inscription, ni compte client, ni formulaire de contact, ni achat en ligne. L’espace de gestion est réservé au personnel autorisé.",
+          "Les pages publiques ne proposent ni inscription, ni compte client, ni achat en ligne. La page d’accueil propose un formulaire pour préparer une demande à envoyer par WhatsApp, décrit ci-dessous. L’espace de gestion est réservé au personnel autorisé.",
           "Lorsque vous contactez le bar par téléphone ou par des services externes, seules les données nécessaires pour répondre à votre demande sont traitées, notamment votre nom, vos coordonnées et le contenu du message.",
           "La navigation peut entraîner le traitement de données techniques nécessaires au fonctionnement du site, telles que l’adresse IP, les informations sur l’appareil et le navigateur, et les journaux techniques générés par l’hébergeur.",
           "Uniquement avec votre consentement préalable, Vercel Web Analytics recueille des données sur les pages consultées, la date et l’heure de la visite, la provenance du trafic, la localisation approximative, l’appareil, le système d’exploitation et le navigateur. Les rapports sont agrégés. Nous n’envoyons aucun événement personnalisé et supprimons les paramètres et fragments des adresses des pages transmises ; les pages d’administration sont exclues."
@@ -304,23 +352,35 @@
         "links": []
       },
       {
+        "title": "Formulaire pour préparer une demande sur WhatsApp",
+        "body": [
+          "Le formulaire demande le type de demande, le nom, le nombre de personnes, la date et l’heure ; les notes sont facultatives. Ces champs servent à préparer le message que vous demandez. Sans les champs obligatoires, vous ne pouvez pas poursuivre depuis le formulaire ; vous pouvez toutefois contacter le bar par téléphone ou par le lien direct vers WhatsApp.",
+          "Pendant la saisie, les données restent dans la mémoire de la page : le site ne les transmet pas à son propre serveur et ne les enregistre pas dans un fichier de réservations. Lorsque vous appuyez sur le bouton pour poursuivre sur WhatsApp, les champs remplis sont inclus dans l’adresse du service externe et transmis à WhatsApp dès son ouverture, même si vous n’envoyez ensuite pas le message dans la conversation.",
+          "Pour transmettre la demande au bar, vous devez appuyer sur Envoyer dans WhatsApp. Remplir le formulaire et ouvrir WhatsApp ne confirment pas la réservation : une réponse de confirmation du bar est nécessaire.",
+          "Les notes sont réservées aux détails d’organisation. N’y indiquez pas de données de santé, d’allergies, de documents ou d’autres informations personnelles sensibles, ni de données inutiles concernant d’autres personnes. Pour les informations alimentaires, consultez la page Allergènes et échangez avec le personnel avant de consommer."
+        ],
+        "links": []
+      },
+      {
         "title": "Finalités et bases juridiques",
         "body": [
           "Les données sont traitées pour répondre aux demandes, fournir des informations sur le bar, gérer les réservations et assurer la sécurité et le bon fonctionnement du site.",
-          "Les données peuvent également servir à produire des statistiques agrégées sur l’utilisation du site et à connaître de manière anonyme le nombre de consultations des pages.",
-          "Pour les demandes des utilisateurs, la base juridique est l’exécution de mesures précontractuelles ou contractuelles ; pour les exigences légales, le respect des obligations légales ; pour le fonctionnement et la sécurité, l’intérêt légitime du responsable. L’activation des statistiques et de Google Maps repose sur un consentement facultatif, révocable à tout moment sans affecter la licéité du traitement antérieur."
+          "Les statistiques facultatives mesurent l’utilisation des pages au moyen de rapports agrégés, sans transmettre les champs du formulaire ni d’événements personnalisés.",
+          "Pour répondre aux demandes et gérer les réservations, la base juridique est l’exécution de mesures précontractuelles à votre demande ou du contrat (article 6, paragraphe 1, point b du RGPD) ; pour les exigences légales, le respect d’obligations légales (point c) ; pour le fonctionnement, l’administration et la sécurité, l’intérêt légitime du responsable à fournir et protéger le site (point f). L’activation des statistiques et de Google Maps repose sur un consentement facultatif (point a), révocable à tout moment sans affecter la licéité du traitement antérieur. Refuser la carte ou les statistiques ne vous empêche pas de contacter le bar ou de demander une réservation.",
+          "Le responsable n’utilise pas les données du site pour des décisions fondées exclusivement sur un traitement automatisé produisant des effets juridiques ou similaires significatifs, ni pour le profilage publicitaire."
         ],
         "links": []
       },
       {
         "title": "Cookies et outils similaires",
         "body": [
-          "Le site n’utilise ni outils de profilage publicitaire, ni Google Analytics, ni Meta Pixel.",
+          "Le responsable n’utilise ni Google Analytics, ni Meta Pixel, ni ses propres outils pour créer des profils publicitaires. Les traitements des prestataires externes suivent également leurs notices respectives.",
           "Des cookies ou outils techniques nécessaires au fonctionnement du site et de l’hébergement peuvent être utilisés. Ils ne nécessitent pas de consentement préalable.",
           "Le site intègre Vercel Web Analytics, fourni par Vercel Inc., pour mesurer les visites et les pages vues. Le service n’est chargé qu’après consentement aux statistiques. Selon Vercel, il identifie les visiteurs sans cookies, au moyen d’un identifiant dérivé de la requête, sans suivi entre différents sites ; la session du visiteur est supprimée après 24 heures. Ce délai ne correspond pas à la conservation des rapports agrégés.",
-          "Le bandeau présente les boutons Refuser et Accepter pour les statistiques et Google Maps. Vous pouvez autoriser séparément les deux finalités dans la section Préférences de cette page, accessible par le lien Confidentialité du bandeau. Les préférences sont enregistrées sur votre appareil dans localStorage, sous la clé bar-da-luciano-cookie-consent-v2, avec la date et l’heure du choix et la version de la notice, jusqu’à leur modification ou à la suppression des données du navigateur. Un ancien consentement à la carte seule n’active pas les statistiques. L’enregistrement reste dans le navigateur : aucun registre centralisé des consentements n’est envoyé au bar, et aucune adresse IP ni aucun identifiant personnel n’est ajouté à cet enregistrement.",
+          "Google Maps reçoit votre adresse IP et les données techniques de la requête et peut utiliser ses propres cookies ou identifiants. Leurs finalités et durées figurent dans sa documentation sur les cookies.",
+          "Le bandeau permet de refuser, d’accepter les deux services ou de personnaliser vos choix. Vous pouvez autoriser séparément les statistiques et Google Maps dans la section Préférences de cette page. Les préférences sont enregistrées sur votre appareil dans localStorage, sous la clé bar-da-luciano-cookie-consent-v2, avec la date et l’heure du choix et la version de la notice, jusqu’à leur modification ou à la suppression des données du navigateur. L’enregistrement reste dans le navigateur : aucun registre centralisé des consentements n’est envoyé au bar, et aucune adresse IP ni aucun identifiant personnel n’est ajouté à cet enregistrement. Si votre navigateur empêche l’enregistrement des choix, les services facultatifs restent désactivés.",
           "Sans consentement ou en cas de refus, les services concernés restent bloqués : les statistiques ne sont pas chargées et la carte n’est pas intégrée. Le bouton d’activation de la carte autorise uniquement Google Maps.",
-          "Vous pouvez retirer votre consentement et choisir à nouveau à tout moment à l’aide du bouton Cookies en bas du site. Le retrait interrompt les nouvelles mesures sans supprimer automatiquement les rapports agrégés déjà produits.",
+          "Le lien Préférences de cookies en bas du site ouvre cette page sans modifier vos choix. Vous pouvez y désactiver chaque service ou refuser les deux ; la modification est immédiate. Le retrait bloque les nouveaux chargements du service et les nouvelles mesures ; il ne supprime pas automatiquement les rapports, données ou cookies déjà recueillis par les prestataires. Vous pouvez aussi gérer les cookies existants depuis le navigateur et les paramètres du prestataire concerné.",
           "Pour en savoir plus sur Vercel Web Analytics, consultez la documentation relative à la confidentialité de Vercel Analytics et la politique de confidentialité de Vercel ci-dessous.",
           "Pour en savoir plus sur le traitement effectué par Google, consultez sa politique de confidentialité et les conditions supplémentaires de Google Maps ci-dessous."
         ],
@@ -340,6 +400,10 @@
           {
             "href": "https://www.google.com/help/terms_maps/",
             "label": "Conditions supplémentaires de Google Maps"
+          },
+          {
+            "label": "Cookies et technologies de Google",
+            "href": "https://policies.google.com/technologies/cookies"
           }
         ]
       },
@@ -347,7 +411,8 @@
         "title": "Prestataires et destinataires des données",
         "body": [
           "Les données nécessaires aux demandes et réservations sont accessibles au responsable et au personnel autorisé du bar. Vercel Inc. fournit l’hébergement et Web Analytics ; le traitement pour le compte du client est régi par son accord de traitement des données (DPA). Google fournit la carte intégrée, chargée uniquement avec consentement. Les prestataires peuvent faire appel aux organismes figurant dans leurs listes de sous-traitants ultérieurs.",
-          "Les liens vers Instagram, les avis Google et WhatsApp ouvrent des services externes. Leur seule présence n’intègre pas les contenus correspondants dans les pages. Leur ouverture entraîne également un traitement par le prestataire selon sa propre politique de confidentialité."
+          "Les liens vers Instagram, les avis Google et WhatsApp ouvrent des services externes. Leur seule présence n’intègre pas les contenus correspondants dans les pages. Leur ouverture entraîne également un traitement par le prestataire selon sa propre politique de confidentialité.",
+          "Les prestataires de messagerie électronique et de téléphonie utilisés interviennent également dans les communications que vous demandez."
         ],
         "links": []
       },
@@ -394,7 +459,8 @@
       {
         "title": "Conservation",
         "body": [
-          "Pour les demandes et réservations, y compris par WhatsApp, la conservation est déterminée par la gestion de la conversation et l’exécution de la réservation. Toute conservation ultérieure est limitée aux données nécessaires aux obligations administratives ou fiscales, ou à la constatation, l’exercice ou la défense d’un droit. Les copies conservées par les services de messagerie suivent également les conditions du prestataire concerné.",
+          "Le site ne conserve pas de copie du brouillon du formulaire dans un fichier de réservations. Après l’ouverture de WhatsApp, la gestion des copies dans la conversation, sur les appareils et dans les éventuelles sauvegardes dépend également des services et paramètres utilisés.",
+          "La durée de conservation adoptée pour les conversations ordinaires concernant les demandes et réservations, y compris les conversations WhatsApp et les courriels, est de 90 jours après la visite ou après le dernier contact si aucune réservation n’est effectuée ; leur suppression est prévue dans ce délai. Au-delà, seules sont conservées séparément les données nécessaires à des obligations administratives ou fiscales précises, pendant la durée légale, ou à la constatation, l’exercice ou la défense d’un droit, pendant la durée nécessaire à cette finalité. Cela n’entraîne pas la conservation automatique de toute la conversation. Les copies gérées par les services externes sont également soumises à leurs délais de suppression et paramètres de sauvegarde.",
           "Pour les journaux techniques, la durée dépend du service d’hébergement et des paramètres contractuels actifs : les critères sont le diagnostic des erreurs, la sécurité et l’analyse des incidents. Les identifiants techniques d’administration suivent l’expiration ou la révocation de la session ; l’historique des modifications GitHub est distinct de la session et conservé pour la traçabilité et la restauration des contenus.",
           "Les limites de disponibilité des rapports figurent dans la documentation de Vercel Web Analytics ci-dessous.",
           "Les rapports statistiques agrégés restent disponibles selon les limites de conservation du forfait Vercel actif. La période de consultation ne garantit pas la suppression de toutes les copies détenues par le prestataire."
@@ -410,24 +476,30 @@
         "title": "Vos droits",
         "body": [
           "Vous pouvez demander l’accès, la rectification, l’effacement, la limitation du traitement, vous opposer au traitement et demander la portabilité des données dans les cas prévus par le règlement (UE) 2016/679.",
+          "Pour exercer ces droits, écrivez à davide_patrizia@alice.it ou contactez le responsable aux coordonnées ci-dessus, en précisant votre demande. Le consentement aux services facultatifs peut également être retiré dans la section Préférences de cette page.",
           "Vous pouvez également introduire une réclamation auprès de l’autorité italienne de protection des données personnelles (Garante per la protezione dei dati personali)."
         ],
-        "links": []
+        "links": [
+          {
+            "label": "Droits et réclamations — autorité italienne de protection des données",
+            "href": "https://www.garanteprivacy.it/i-miei-diritti"
+          }
+        ]
       }
     ]
   },
   "de": {
     "title": "Datenschutz- und Cookie-Richtlinie",
     "label": "Datenschutz",
-    "updated": "Zuletzt aktualisiert: 20. September 2026 · Version 2026-09-20.2",
-    "intro": "Diese Hinweise erläutern zusammenfassend die Verarbeitung personenbezogener Daten beim Besuch der Website von Bar da Luciano di Curzio Davide.",
+    "updated": "Zuletzt aktualisiert: 30. November 2026 · Version 2026-11-30.1",
+    "intro": "Diese Hinweise erläutern zusammenfassend die Verarbeitung personenbezogener Daten beim Besuch der Website von Bar da Luciano.",
     "preferences": "Einstellungen",
-    "preferencesText": "Du kannst jeden Dienst einzeln aktivieren oder deaktivieren. Deine Auswahl wird sofort gespeichert.",
+    "preferencesText": "Du kannst jeden Dienst einzeln aktivieren oder deaktivieren. Die Auswahl gilt sofort; verhindert der Browser das Speichern, bleiben optionale Dienste deaktiviert.",
     "sections": [
       {
         "title": "Verantwortlicher",
         "body": [
-          "Verantwortlich für die Verarbeitung ist Bar da Luciano di Curzio Davide, Via Nazareth 20, 35128 Padova, Italien.",
+          "Verantwortlich für die Verarbeitung ist Curzio Davide, Inhaber der Bar da Luciano, Via Nazareth 20, 35128 Padova, Italien, italienische Umsatzsteuernummer 03476210285.",
           "Bei Datenschutzfragen erreichst du die Bar unter davide_patrizia@alice.it oder +39 049 981 3795."
         ],
         "links": []
@@ -435,7 +507,7 @@
       {
         "title": "Verarbeitete Daten",
         "body": [
-          "Die öffentlichen Seiten bieten keine Registrierung, Kundenkonten, Kontaktformulare oder Onlinekäufe an. Der Verwaltungsbereich ist autorisierten Mitarbeitenden vorbehalten.",
+          "Die öffentlichen Seiten bieten keine Registrierung, Kundenkonten oder Onlinekäufe an. Auf der Startseite gibt es ein unten beschriebenes Formular, um eine Anfrage für WhatsApp vorzubereiten. Der Verwaltungsbereich ist autorisierten Mitarbeitenden vorbehalten.",
           "Bei Kontaktaufnahme per Telefon oder über externe Dienste werden nur die zur Beantwortung erforderlichen Daten verarbeitet, beispielsweise Name, Kontaktdaten und Nachrichteninhalt.",
           "Beim Besuch können technische Daten verarbeitet werden, die für den Betrieb erforderlich sind, etwa IP-Adresse, Geräte- und Browserdaten sowie technische Protokolle des Hostingdienstes.",
           "Nur mit vorheriger Einwilligung erhebt Vercel Web Analytics Daten zu besuchten Seiten, Datum und Uhrzeit, Herkunft des Datenverkehrs, ungefährer geografischer Lage, Gerät, Betriebssystem und Browser. Berichte werden aggregiert. Wir senden keine benutzerdefinierten Ereignisse und entfernen Parameter und Fragmente aus übermittelten Seitenadressen; Verwaltungsseiten sind ausgeschlossen."
@@ -443,23 +515,35 @@
         "links": []
       },
       {
+        "title": "Formular zum Vorbereiten einer WhatsApp-Anfrage",
+        "body": [
+          "Das Formular verlangt Anfragetyp, Namen, Personenzahl, Datum und Uhrzeit; Hinweise sind freiwillig. Diese Angaben dienen dazu, die von dir gewünschte Nachricht vorzubereiten. Ohne die Pflichtfelder kannst du das Formular nicht abschließen; du kannst die Bar weiterhin telefonisch oder über den direkten WhatsApp-Link kontaktieren.",
+          "Beim Ausfüllen bleiben die Daten im Speicher der Seite: Die Website übermittelt sie nicht an ihren eigenen Server und speichert sie nicht in einer Reservierungsdatenbank. Wenn du die Schaltfläche zum Fortfahren auf WhatsApp betätigst, werden die ausgefüllten Felder in die Adresse des externen Dienstes aufgenommen und bereits beim Öffnen an WhatsApp übermittelt, auch wenn du die Chatnachricht anschließend nicht sendest.",
+          "Damit die Anfrage bei der Bar ankommt, musst du in WhatsApp auf Senden tippen. Das Ausfüllen des Formulars und das Öffnen von WhatsApp bestätigen keine Reservierung: Eine Bestätigung durch die Bar ist erforderlich.",
+          "Hinweise sind nur für organisatorische Angaben bestimmt. Trage keine Gesundheitsdaten, Allergien, Dokumente oder andere sensible personenbezogene Informationen und keine unnötigen Daten anderer Personen ein. Informationen zu Lebensmitteln findest du auf der Seite Allergene; sprich vor dem Verzehr mit dem Personal."
+        ],
+        "links": []
+      },
+      {
         "title": "Zwecke und Rechtsgrundlagen",
         "body": [
           "Die Daten werden verarbeitet, um Anfragen zu beantworten, über die Bar zu informieren, Reservierungen zu bearbeiten und die Sicherheit sowie den ordnungsgemäßen Betrieb der Website zu gewährleisten.",
-          "Daten können außerdem für aggregierte Nutzungsstatistiken verarbeitet werden, um anonym zu ermitteln, wie oft Seiten aufgerufen werden.",
-          "Rechtsgrundlage für Anfragen ist die Durchführung vorvertraglicher Maßnahmen oder eines Vertrags, für gesetzliche Anforderungen die Erfüllung rechtlicher Pflichten und für Betrieb und Sicherheit das berechtigte Interesse des Verantwortlichen. Die Aktivierung von Statistiken und Google Maps beruht auf einer freiwilligen, jederzeit widerruflichen Einwilligung. Die Rechtmäßigkeit der vorherigen Verarbeitung bleibt vom Widerruf unberührt."
+          "Freiwillige Statistiken messen die Seitennutzung anhand aggregierter Berichte, ohne Formularfelder oder benutzerdefinierte Ereignisse zu übermitteln.",
+          "Rechtsgrundlage für die Beantwortung von Anfragen und die Bearbeitung von Reservierungen ist die Durchführung vorvertraglicher Maßnahmen auf deinen Wunsch oder eines Vertrags (Art. 6 Abs. 1 Buchst. b DSGVO), für gesetzliche Anforderungen die Erfüllung rechtlicher Pflichten (Buchst. c) und für Betrieb, Verwaltung und Sicherheit das berechtigte Interesse des Verantwortlichen, die Website bereitzustellen und zu schützen (Buchst. f). Die Aktivierung von Statistiken und Google Maps beruht dagegen auf einer freiwilligen, jederzeit widerruflichen Einwilligung (Buchst. a). Die Rechtmäßigkeit der vorherigen Verarbeitung bleibt unberührt. Die Ablehnung von Karte oder Statistiken hindert dich nicht daran, die Bar zu kontaktieren oder eine Reservierung anzufragen.",
+          "Der Verantwortliche nutzt Website-Daten weder für ausschließlich automatisierte Entscheidungen mit rechtlicher oder ähnlich erheblicher Wirkung noch zur Erstellung von Werbeprofilen."
         ],
         "links": []
       },
       {
         "title": "Cookies und ähnliche Technologien",
         "body": [
-          "Die Website verwendet keine Werkzeuge zur Erstellung von Werbeprofilen, kein Google Analytics und kein Meta Pixel.",
+          "Der Verantwortliche verwendet weder Google Analytics noch Meta Pixel oder eigene Werkzeuge zur Erstellung von Werbeprofilen. Für Verarbeitungen externer Anbieter gelten auch deren jeweilige Datenschutzhinweise.",
           "Für den Betrieb der Website und des Hostings erforderliche Cookies oder technische Werkzeuge können verwendet werden. Dafür ist keine vorherige Einwilligung erforderlich.",
           "Die Website integriert Vercel Web Analytics von Vercel Inc., um Besuche und Seitenaufrufe zu messen. Der Dienst wird erst nach Einwilligung in Statistiken geladen. Laut Vercel werden Besucher ohne Cookies durch eine aus der Anfrage abgeleitete Kennung erkannt, ohne websiteübergreifende Verfolgung; die Besuchersitzung wird nach 24 Stunden verworfen. Diese Frist entspricht nicht der Aufbewahrungsdauer aggregierter Berichte.",
-          "Das Banner enthält die Schaltflächen Ablehnen und Akzeptieren für Statistiken und Google Maps. Beide Zwecke können im Bereich Einstellungen dieser Seite getrennt erlaubt werden, erreichbar über den Datenschutz-Link im Banner. Die Auswahl wird auf deinem Gerät im localStorage unter bar-da-luciano-cookie-consent-v2 gespeichert, zusammen mit Datum und Uhrzeit sowie der Version dieser Hinweise, bis du sie änderst oder Browserdaten löschst. Frühere Einwilligungen nur zur Karte aktivieren keine Statistiken. Der Eintrag bleibt im Browser: Es wird kein zentrales Einwilligungsprotokoll an die Bar gesendet, und diesem Eintrag werden weder IP-Adressen noch persönliche Kennungen hinzugefügt.",
+          "Google Maps erhält deine IP-Adresse und technische Anfragedaten und kann eigene Cookies oder Kennungen verwenden. Zwecke und Laufzeiten sind in der Cookie-Dokumentation von Google beschrieben.",
+          "Das Banner ermöglicht dir, abzulehnen, beide Dienste zu akzeptieren oder deine Auswahl anzupassen. Statistiken und Google Maps kannst du im Bereich Einstellungen dieser Seite getrennt erlauben. Die Auswahl wird auf deinem Gerät im localStorage unter bar-da-luciano-cookie-consent-v2 gespeichert, zusammen mit Datum und Uhrzeit sowie der Version dieser Hinweise, bis du sie änderst oder Browserdaten löschst. Der Eintrag bleibt im Browser: Es wird kein zentrales Einwilligungsprotokoll an die Bar gesendet, und diesem Eintrag werden weder IP-Adressen noch persönliche Kennungen hinzugefügt. Verhindert der Browser das Speichern der Auswahl, bleiben optionale Dienste deaktiviert.",
           "Ohne Einwilligung oder bei Ablehnung bleiben die jeweiligen Dienste gesperrt: Statistiken werden nicht geladen und die Karte nicht eingebettet. Die Aktivierungsschaltfläche an der Karte erlaubt ausschließlich Google Maps.",
-          "Du kannst die Einwilligung jederzeit über Cookie-Einstellungen am Seitenende widerrufen und neu wählen. Der Widerruf beendet neue Messungen, löscht aber bereits erstellte aggregierte Berichte nicht automatisch.",
+          "Der Link Cookie-Einstellungen am Seitenende öffnet diese Seite, ohne deine Auswahl zu ändern. Hier kannst du jeden Dienst deaktivieren oder beide ablehnen; die Änderung gilt sofort. Der Widerruf verhindert neue Ladevorgänge des Dienstes und neue Messungen; bereits bei Anbietern vorhandene Berichte, Daten oder Cookies werden dadurch nicht automatisch gelöscht. Vorhandene Cookies kannst du auch über den Browser und die Einstellungen des jeweiligen Anbieters verwalten.",
           "Weitere Informationen zu Vercel Web Analytics findest du in den unten verlinkten Datenschutzhinweisen zu Vercel Analytics und von Vercel.",
           "Weitere Informationen zur Datenverarbeitung durch Google findest du in der unten verlinkten Datenschutzerklärung und den zusätzlichen Nutzungsbedingungen von Google Maps."
         ],
@@ -479,6 +563,10 @@
           {
             "href": "https://www.google.com/help/terms_maps/",
             "label": "Zusätzliche Nutzungsbedingungen für Google Maps"
+          },
+          {
+            "label": "Cookies und Technologien von Google",
+            "href": "https://policies.google.com/technologies/cookies"
           }
         ]
       },
@@ -486,7 +574,8 @@
         "title": "Dienstleister und Datenempfänger",
         "body": [
           "Die für Anfragen und Reservierungen erforderlichen Daten sind dem Verantwortlichen und autorisierten Mitarbeitenden der Bar zugänglich. Vercel Inc. stellt Hosting und Web Analytics bereit; die Verarbeitung im Kundenauftrag regelt die zugehörige Vereinbarung zur Datenverarbeitung (DPA). Google stellt die eingebettete Karte bereit, die nur mit Einwilligung geladen wird. Die Anbieter können die in ihren Listen genannten Unterauftragsverarbeiter einsetzen.",
-          "Links zu Instagram, Google-Bewertungen und WhatsApp öffnen externe Dienste. Allein durch diese Links werden deren Inhalte nicht in unsere Seiten eingebettet. Beim Öffnen verarbeitet auch der jeweilige Anbieter Daten gemäß seinen Datenschutzhinweisen."
+          "Links zu Instagram, Google-Bewertungen und WhatsApp öffnen externe Dienste. Allein durch diese Links werden deren Inhalte nicht in unsere Seiten eingebettet. Beim Öffnen verarbeitet auch der jeweilige Anbieter Daten gemäß seinen Datenschutzhinweisen.",
+          "An den von dir gewünschten Mitteilungen sind auch die verwendeten E-Mail- und Telefondienstleister beteiligt."
         ],
         "links": []
       },
@@ -533,7 +622,8 @@
       {
         "title": "Aufbewahrung",
         "body": [
-          "Bei Anfragen und Reservierungen, auch über WhatsApp, richtet sich die Aufbewahrung nach der Bearbeitung des Gesprächs und der Durchführung der Reservierung. Eine anschließende Aufbewahrung beschränkt sich auf Daten, die für Verwaltungs- oder Steuerpflichten oder zur Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen erforderlich sind. Für Kopien bei Nachrichtendiensten gelten auch die Bedingungen des jeweiligen Anbieters.",
+          "Die Website bewahrt keine Kopie des Formularentwurfs in einer Reservierungsdatenbank auf. Nach dem Öffnen von WhatsApp hängt die Verwaltung von Kopien im Chat, auf Geräten und in möglichen Sicherungen auch von den verwendeten Diensten und Einstellungen ab.",
+          "Für gewöhnliche Gespräche zu Anfragen und Reservierungen, einschließlich WhatsApp-Chats und E-Mails, gilt eine Aufbewahrungsfrist von 90 Tagen nach dem Besuch oder nach dem letzten Kontakt, wenn keine Reservierung zustande kommt; innerhalb dieser Frist ist die Löschung vorgesehen. Darüber hinaus werden nur die für konkrete Verwaltungs- oder Steuerpflichten erforderlichen Daten für die gesetzliche Frist oder die zur Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen erforderlichen Daten für die dafür notwendige Dauer getrennt aufbewahrt. Dies bedeutet keine automatische Aufbewahrung des gesamten Gesprächs. Für Kopien bei externen Diensten gelten auch deren Löschfristen und Sicherungseinstellungen.",
           "Bei technischen Protokollen hängt die Dauer vom Hostingdienst und den aktiven Vertragsbedingungen ab. Maßgeblich sind Fehlerdiagnose, Sicherheit und die Untersuchung von Vorfällen. Technische Zugangsdaten des Verwaltungsbereichs richten sich nach Ablauf oder Widerruf der Sitzung; die GitHub-Änderungshistorie ist davon getrennt und wird zur Nachvollziehbarkeit und Wiederherstellung von Inhalten aufbewahrt.",
           "Die Verfügbarkeitsfristen der Berichte sind in der unten verlinkten Dokumentation zu Vercel Web Analytics veröffentlicht.",
           "Aggregierte Statistikberichte bleiben innerhalb der Aufbewahrungsgrenzen des aktiven Vercel-Tarifs verfügbar. Das Berichtsfenster garantiert nicht die Löschung aller beim Anbieter vorhandenen Kopien."
@@ -549,24 +639,30 @@
         "title": "Deine Rechte",
         "body": [
           "Du kannst in den von der Verordnung (EU) 2016/679 vorgesehenen Fällen Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Datenübertragbarkeit verlangen sowie der Verarbeitung widersprechen.",
+          "Zur Ausübung dieser Rechte schreibe an davide_patrizia@alice.it oder kontaktiere den Verantwortlichen über die oben genannten Angaben und erläutere deine Anfrage. Die Einwilligung in optionale Dienste kannst du auch im Bereich Einstellungen dieser Seite widerrufen.",
           "Du kannst dich außerdem bei der italienischen Datenschutzbehörde (Garante per la protezione dei dati personali) beschweren."
         ],
-        "links": []
+        "links": [
+          {
+            "label": "Rechte und Beschwerden — italienische Datenschutzbehörde",
+            "href": "https://www.garanteprivacy.it/i-miei-diritti"
+          }
+        ]
       }
     ]
   },
   "es": {
     "title": "Política de privacidad y cookies",
     "label": "Privacidad",
-    "updated": "Última actualización: 20 de septiembre de 2026 · Versión 2026-09-20.2",
-    "intro": "Esta política resume cómo se tratan los datos personales de quienes visitan el sitio de Bar da Luciano di Curzio Davide.",
+    "updated": "Última actualización: 30 de noviembre de 2026 · Versión 2026-11-30.1",
+    "intro": "Esta política resume cómo se tratan los datos personales de quienes visitan el sitio de Bar da Luciano.",
     "preferences": "Preferencias",
-    "preferencesText": "Puedes autorizar o desactivar cada servicio. Tus elecciones se guardan inmediatamente.",
+    "preferencesText": "Puedes autorizar o desactivar cada servicio. Las elecciones se aplican inmediatamente; si el navegador impide guardarlas, los servicios opcionales permanecen desactivados.",
     "sections": [
       {
         "title": "Responsable del tratamiento",
         "body": [
-          "El responsable del tratamiento es Bar da Luciano di Curzio Davide, con sede en Via Nazareth 20, 35128 Padova, Italia.",
+          "El responsable del tratamiento es Curzio Davide, titular del Bar da Luciano, con sede en Via Nazareth 20, 35128 Padova, Italia, número de IVA 03476210285.",
           "Para consultas sobre privacidad, puedes contactar con el bar en davide_patrizia@alice.it o en el +39 049 981 3795."
         ],
         "links": []
@@ -574,7 +670,7 @@
       {
         "title": "Datos tratados",
         "body": [
-          "Las páginas públicas no ofrecen registro, cuentas de cliente, formularios de contacto ni compras en línea. El área de gestión está reservada al personal autorizado.",
+          "Las páginas públicas no ofrecen registro, cuentas de cliente ni compras en línea. La página de inicio incluye un formulario para preparar una solicitud y enviarla por WhatsApp, descrito a continuación. El área de gestión está reservada al personal autorizado.",
           "Cuando contactas con el bar por teléfono o mediante servicios externos, solo se tratan los datos necesarios para responder, como el nombre, los datos de contacto y el contenido del mensaje.",
           "Durante la navegación pueden tratarse datos técnicos necesarios para el funcionamiento del sitio, como la dirección IP, información del dispositivo y navegador, y registros técnicos generados por el servicio de alojamiento.",
           "Solo con consentimiento previo, Vercel Web Analytics recoge datos sobre las páginas visitadas, fecha y hora, procedencia del tráfico, ubicación geográfica aproximada, dispositivo, sistema operativo y navegador. Los informes son agregados. No enviamos eventos personalizados y eliminamos parámetros y fragmentos de las direcciones de las páginas transmitidas; las páginas de administración quedan excluidas."
@@ -582,23 +678,35 @@
         "links": []
       },
       {
+        "title": "Formulario para preparar una solicitud por WhatsApp",
+        "body": [
+          "El formulario requiere el tipo de solicitud, nombre, número de personas, fecha y hora; las notas son opcionales. Estos campos sirven para preparar el mensaje que solicitas. Si no completas los campos obligatorios, no puedes continuar desde el formulario; puedes seguir contactando con el bar por teléfono o mediante el enlace directo a WhatsApp.",
+          "Mientras completas el formulario, los datos permanecen en la memoria de la página: el sitio no los envía a su propio servidor ni los guarda en una base de datos de reservas. Al pulsar el botón para continuar en WhatsApp, los campos completados se incluyen en la dirección del servicio externo y se transmiten a WhatsApp al abrirlo, aunque después no envíes el mensaje en el chat.",
+          "Para que la solicitud llegue al bar debes pulsar Enviar en WhatsApp. Completar el formulario y abrir WhatsApp no confirma la reserva: es necesaria una respuesta de confirmación del bar.",
+          "Las notas solo están destinadas a detalles de organización. No introduzcas datos de salud, alergias, documentos u otra información personal sensible, ni datos innecesarios de otras personas. Para información alimentaria, consulta la página Alérgenos y habla con el personal antes de consumir."
+        ],
+        "links": []
+      },
+      {
         "title": "Finalidades y bases jurídicas",
         "body": [
           "Los datos se tratan para responder a consultas, facilitar información sobre el bar, gestionar reservas y garantizar la seguridad y el correcto funcionamiento del sitio.",
-          "También pueden tratarse para elaborar estadísticas agregadas de uso y conocer de forma anónima cuántas visitas reciben las páginas.",
-          "Para las consultas, la base jurídica es la aplicación de medidas precontractuales o contractuales; para los requisitos legales, el cumplimiento de obligaciones legales; para el funcionamiento y la seguridad, el interés legítimo del responsable. La activación de estadísticas y Google Maps se basa en un consentimiento opcional que puede retirarse en cualquier momento sin afectar a la licitud del tratamiento anterior."
+          "Las estadísticas opcionales miden el uso de las páginas mediante informes agregados, sin enviar campos del formulario ni eventos personalizados.",
+          "La base jurídica para responder a consultas y gestionar reservas es la aplicación de medidas precontractuales a petición tuya o la ejecución de un contrato (artículo 6, apartado 1, letra b del RGPD); para los requisitos legales, el cumplimiento de obligaciones legales (letra c); y para el funcionamiento, administración y seguridad, el interés legítimo del responsable en facilitar y proteger el sitio (letra f). La activación de estadísticas y Google Maps se basa, en cambio, en un consentimiento opcional (letra a), que puede retirarse en cualquier momento sin afectar a la licitud del tratamiento anterior. Rechazar el mapa o las estadísticas no impide contactar con el bar ni solicitar una reserva.",
+          "El responsable no utiliza datos del sitio para decisiones basadas únicamente en tratamientos automatizados con efectos jurídicos o de importancia similar, ni para elaborar perfiles publicitarios."
         ],
         "links": []
       },
       {
         "title": "Cookies y herramientas similares",
         "body": [
-          "El sitio no utiliza herramientas de elaboración de perfiles publicitarios, Google Analytics ni Meta Pixel.",
+          "El responsable no utiliza Google Analytics, Meta Pixel ni herramientas propias para crear perfiles publicitarios. El tratamiento de los proveedores externos también se rige por sus respectivas políticas de privacidad.",
           "Pueden utilizarse cookies o herramientas técnicas necesarias para el funcionamiento del sitio y del alojamiento. Estas herramientas no requieren consentimiento previo.",
           "El sitio integra Vercel Web Analytics, de Vercel Inc., para medir visitas y páginas vistas. El servicio solo se carga tras aceptar las estadísticas. Según Vercel, identifica a los visitantes sin cookies mediante un identificador derivado de la solicitud, sin seguimiento entre sitios distintos; la sesión del visitante se descarta después de 24 horas. Este plazo no equivale al de conservación de los informes agregados.",
-          "El aviso presenta los botones Rechazar y Aceptar para las estadísticas y Google Maps. Puedes autorizar cada finalidad por separado en la sección Preferencias de esta página, accesible desde el enlace Privacidad del aviso. Las preferencias se guardan en tu dispositivo mediante localStorage bajo la clave bar-da-luciano-cookie-consent-v2, junto con la fecha y hora de la elección y la versión de la política, hasta que las cambies o borres los datos del navegador. Los consentimientos anteriores para el mapa no activan las estadísticas. El registro permanece en el navegador: no se envía al bar un registro centralizado de consentimientos ni se añaden direcciones IP o identificadores personales a este registro.",
+          "Google Maps recibe tu dirección IP y datos técnicos de la solicitud y puede utilizar cookies o identificadores propios. Sus finalidades y duraciones se describen en la documentación de cookies de Google.",
+          "El aviso permite rechazar, aceptar ambos servicios o personalizar tus elecciones. Puedes autorizar las estadísticas y Google Maps por separado en la sección Preferencias de esta página. Las preferencias se guardan en tu dispositivo mediante localStorage bajo la clave bar-da-luciano-cookie-consent-v2, junto con la fecha y hora de la elección y la versión de la política, hasta que las cambies o borres los datos del navegador. El registro permanece en el navegador: no se envía al bar un registro centralizado de consentimientos ni se añaden direcciones IP o identificadores personales a este registro. Si el navegador impide guardar las elecciones, los servicios opcionales permanecen desactivados.",
           "Sin consentimiento o en caso de rechazo, los servicios correspondientes permanecen bloqueados: no se cargan las estadísticas ni se incorpora el mapa. El botón de activación del mapa autoriza únicamente Google Maps.",
-          "Puedes retirar el consentimiento y elegir de nuevo en cualquier momento mediante el botón Cookies al pie del sitio. La retirada detiene las nuevas mediciones sin eliminar automáticamente los informes agregados ya elaborados.",
+          "El enlace Preferencias de cookies al pie del sitio abre esta página sin cambiar tus elecciones. Aquí puedes desactivar cada servicio o rechazar ambos; el cambio se aplica inmediatamente. La retirada bloquea nuevas cargas del servicio y nuevas mediciones; no elimina automáticamente informes, datos o cookies ya recogidos por los proveedores. También puedes gestionar las cookies existentes mediante el navegador y los ajustes del proveedor correspondiente.",
           "Para obtener más información sobre Vercel Web Analytics, consulta la documentación de privacidad de Vercel Analytics y la política de privacidad de Vercel enlazadas a continuación.",
           "Para obtener más información sobre el tratamiento de Google, consulta su política de privacidad y las condiciones adicionales de Google Maps enlazadas a continuación."
         ],
@@ -618,6 +726,10 @@
           {
             "href": "https://www.google.com/help/terms_maps/",
             "label": "Condiciones adicionales de Google Maps"
+          },
+          {
+            "label": "Cookies y tecnologías de Google",
+            "href": "https://policies.google.com/technologies/cookies"
           }
         ]
       },
@@ -625,7 +737,8 @@
         "title": "Proveedores y destinatarios de los datos",
         "body": [
           "Los datos necesarios para consultas y reservas son accesibles al responsable y al personal autorizado del bar. Vercel Inc. proporciona alojamiento y Web Analytics; el tratamiento por cuenta del cliente se rige por su acuerdo de tratamiento de datos (DPA). Google proporciona el mapa incorporado, que solo se carga con consentimiento. Los proveedores pueden recurrir a las entidades indicadas en sus listas de subencargados.",
-          "Los enlaces a Instagram, las reseñas de Google y WhatsApp abren servicios externos. Su mera presencia no incorpora los contenidos de esos servicios en las páginas. Al abrirlos, el proveedor también trata datos según su propia política de privacidad."
+          "Los enlaces a Instagram, las reseñas de Google y WhatsApp abren servicios externos. Su mera presencia no incorpora los contenidos de esos servicios en las páginas. Al abrirlos, el proveedor también trata datos según su propia política de privacidad.",
+          "En las comunicaciones que solicitas también intervienen los proveedores de los servicios de correo electrónico y telefonía utilizados."
         ],
         "links": []
       },
@@ -672,7 +785,8 @@
       {
         "title": "Conservación",
         "body": [
-          "Para consultas y reservas, incluidas las realizadas por WhatsApp, la conservación depende de la gestión de la conversación y de la ejecución de la reserva. Cualquier conservación posterior se limita a los datos necesarios para obligaciones administrativas o fiscales, o para formular, ejercer o defender reclamaciones. Las copias mantenidas por los servicios de mensajería también siguen las condiciones de su proveedor.",
+          "El sitio no conserva una copia del borrador del formulario en una base de datos de reservas. Tras abrir WhatsApp, la gestión de copias en el chat, dispositivos y posibles copias de seguridad también depende de los servicios y ajustes utilizados.",
+          "El plazo de conservación adoptado para conversaciones ordinarias sobre consultas y reservas, incluidos los chats de WhatsApp y correos electrónicos, es de 90 días después de la visita o del último contacto si no se realiza una reserva; la eliminación está prevista dentro de ese plazo. Después solo se conservan por separado los datos necesarios para obligaciones administrativas o fiscales específicas durante el plazo legal, o para formular, ejercer o defender reclamaciones durante el tiempo necesario para esa finalidad. Esto no implica conservar automáticamente toda la conversación. Las copias gestionadas por servicios externos también están sujetas a sus plazos de eliminación y ajustes de copia de seguridad.",
           "Para los registros técnicos, el plazo depende del servicio de alojamiento y de las condiciones contractuales activas: los criterios son el diagnóstico de errores, la seguridad y el análisis de incidentes. Las credenciales técnicas del área administrativa siguen la caducidad o revocación de la sesión; el historial de cambios de GitHub es independiente de la sesión y se conserva para la trazabilidad y la restauración de contenidos.",
           "Los límites de disponibilidad de los informes se publican en la documentación de Vercel Web Analytics enlazada a continuación.",
           "Los informes estadísticos agregados permanecen disponibles según los límites de conservación del plan Vercel activo. El período de consulta no garantiza la eliminación de todas las copias en poder del proveedor."
@@ -688,9 +802,15 @@
         "title": "Tus derechos",
         "body": [
           "Puedes solicitar acceso, rectificación, supresión, limitación del tratamiento y portabilidad de los datos, así como oponerte al tratamiento en los casos previstos por el Reglamento (UE) 2016/679.",
+          "Para ejercer estos derechos, escribe a davide_patrizia@alice.it o contacta con el responsable mediante los datos anteriores, indicando tu solicitud. También puedes retirar el consentimiento para servicios opcionales en la sección Preferencias de esta página.",
           "También puedes presentar una reclamación ante la autoridad italiana de protección de datos personales (Garante per la protezione dei dati personali)."
         ],
-        "links": []
+        "links": [
+          {
+            "label": "Derechos y reclamaciones — autoridad italiana de protección de datos",
+            "href": "https://www.garanteprivacy.it/i-miei-diritti"
+          }
+        ]
       }
     ]
   }

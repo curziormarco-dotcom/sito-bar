@@ -1,16 +1,19 @@
 "use client";
 
 import { Analytics } from "@vercel/analytics/react";
-import { readPreferences, useCookieConsent } from "./cookie-consent";
+import { usePathname } from "next/navigation";
+import { useCookieConsent } from "./cookie-consent";
 
 export function SiteAnalytics() {
-  const { analytics, isReady } = useCookieConsent();
-  if (!isReady || !analytics || process.env.NODE_ENV !== "production") return null;
+  const { analytics, isReady, canSendAnalytics } = useCookieConsent();
+  const pathname = usePathname();
+  const isPrivatePath = (path: string) => path === "/admin" || path.startsWith("/admin/") || path === "/keystatic" || path.startsWith("/keystatic/") || path === "/api" || path.startsWith("/api/");
+  if (!isReady || !analytics || isPrivatePath(pathname) || process.env.NODE_ENV !== "production") return null;
   return <Analytics beforeSend={(event) => {
-    // Check persisted consent for every event, including after revocation in another tab.
-    if (!readPreferences()?.analytics) return null;
+    // Check the current choice for every event, including revocation when saving is blocked.
+    if (!canSendAnalytics()) return null;
     const url = new URL(event.url);
-    if (url.pathname === "/admin" || url.pathname.startsWith("/keystatic") || url.pathname.startsWith("/api/")) return null;
+    if (isPrivatePath(url.pathname)) return null;
     url.search = "";
     url.hash = "";
     return { ...event, url: url.toString() };
